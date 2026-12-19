@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "2.1.0",
+  "versionCode": 6,
+  "versionName": "2.2.0",
   "apkBase64Url": "https://raw.githubusercontent.com/hillelitzkovitz-source/Taam-bait/main/recipe-app.apk.b64",
-  "sha256": "83c4eca3596f32532563e63101a8a6aa698a9b3d3c420b60e8eb72c3b00c58d3",
-  "changelog": "טעם־בית 2.1: עדכונים אוטומטיים מ־GitHub בלחיצה אחת — בדיקת גרסה, הורדה, אימות SHA-256 והתקנה מעל הקיים בלי למחוק נתונים.",
+  "sha256": "acd5e9c122b2bc13f1baf83703a3e9d048ad0bcbd9af709fe0bb363ef13fab6a",
+  "changelog": "שף־בית 2.2: שם ולוגו חדשים ומקצועיים, מחשבון עלות מנה, התראות תפוגה ומלאי, סליידרי טעם, מצב ידיים נקיות עם פקודות קוליות, וערך תזונתי משוער למנה.",
   "mandatory": false
 }
