@@ -1,0 +1,8 @@
+{
+  "versionCode": 5,
+  "versionName": "2.1.0",
+  "apkBase64Url": "https://raw.githubusercontent.com/hillelitzkovitz-source/Taam-bait/main/recipe-app.apk.b64",
+  "sha256": "83c4eca3596f32532563e63101a8a6aa698a9b3d3c420b60e8eb72c3b00c58d3",
+  "changelog": "טעם־בית 2.1: עדכונים אוטומטיים מ־GitHub בלחיצה אחת — בדיקת גרסה, הורדה, אימות SHA-256 והתקנה מעל הקיים בלי למחוק נתונים.",
+  "mandatory": false
+}
